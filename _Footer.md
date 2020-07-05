@@ -1,0 +1,1 @@
+_If you would like to contribute to this project, join us at https://www.endcoronavirus.org. Find us in the `#response-patientaid-general` channel and say hi!_
