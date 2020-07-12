@@ -10,7 +10,7 @@ We aim to deliver 2 sets of webpage services for each of them to access.
 # 3.High level Requirements and Scope 
 ## 3.1.The patient gets help with acute symptoms 
 Adhering to the core principle of PatientAid to help healthcare providers to save the most lives amid the COVID-19 pandemic, individuals who have similar symptoms or suspect they might have COVID-19 will use PatientAid to get medical help, this includes patients who are in critical conditions that require immediate hospitalisation. After going through the list of acute symptoms if the patient confirms to have one or many of acute symptoms, s/he is directed to complete the session and to be scheduled an ambulance appointment for. Because its severity this is the first step of the user journey once the session starts. 
-[sample wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.1.1%20acute%20symptoms.png)
+![Sample wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.1.1%20acute%20symptoms.png)
 
 ## 3.2.The patient goes through COVID-19 self-assessment
 If the patient doesn't have any acute symptoms, through the self-assessment the patient completes three steps for different questions, which include COVID-19 relevant symptoms, underlying diseases and demographic data that are described as medical metadata. Medical metadata comes from the actual healthcare provider that adopts PatientAid, by an import procedure to load them into PatientAid database at deployment stage.  
