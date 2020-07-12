@@ -66,17 +66,17 @@ Similar to the NHS example, the patient should be given an explanation of why in
 ## 3.8.Data import
 As PatientAid is designed upon broad range of metadata to be prepared or tailored by the healthcare provider, a facility for a user to be able to load those data into database at deployment stage and later as needed is required. 
 
-# 4.Scope 
+## 3.9.Scope 
 Below epics are identified to form the scope of PaitentAid MVP: 
-### 4.1. Provide the landing page with T&Cs consent
-### 4.2. The patient to consider acute symptoms and the first step 
-### 4.3. The patient to consider COVID-19 related symptoms 
-### 4.4. The patient to consider underlying diseases 
-### 4.5. The patient to provide demographic info
-### 4.6. The patient to provide minimal and necessary contact info 
-### 4.7. The patient is presented with a triage result 
-### 4.8. The patient is able to discard the session 
-### 4.9. The coordinator is able to update the patient record with the confirmed appointment 
-### 4.10. The coordinator is able to indicate an invalid patient record
-### 4.11. The system sends a notification to the patient 
-### 4.12. An admin user is able to upload medical metadata at anytime required 
+* Provide the landing page with T&Cs consent
+* The patient to consider acute symptoms and the first step 
+* The patient to consider COVID-19 related symptoms 
+* The patient to consider underlying diseases 
+* The patient to provide demographic info
+* The patient to provide minimal and necessary contact info 
+* The patient is presented with a triage result 
+* The patient is able to discard the session 
+* The coordinator is able to update the patient record with the confirmed appointment 
+* The coordinator is able to indicate an invalid patient record
+* The system sends a notification to the patient 
+* An admin user is able to upload medical metadata at anytime required 
