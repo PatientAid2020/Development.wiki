@@ -54,20 +54,7 @@ If the coordinator is unable to make the appointment due to erroneous key contac
 ## 3.6.The patient receives the notification via an email and/or text message 
 Based on pre-canned templates, the system delivers the notification to the patient via an email and/or text. This covers both successful and unsuccessful cases. Below are two sample templates with parameters in square bracket. 
 
-`Dear **[patient’s name]**,
-We have received your medical request **[request id]** and based on your circumstances below is what you should expect:
-* Ambulance service: An ambulance and medical team have been scheduled to pick you up at your residence at **[patient’s address]**, at approximately **[date: time]**. Please make sure your phone is reachable via **[patient’s contact number]**.
-* Callback service: A telephone appointment has been made at **[date: time]**. Please make sure your phone is reachable via **[patient’s contact number]** for someone to call you.
-* Test appointment: A COVID-19 test appointment has been made at **[date: time]** at your residence **[patient’s address]**. Please get ready and make sure your phone is reachable via **[patient’s contact number]** in case someone needs to call you.
-The help is under the way, stay calm and take care of yourself.
-Yours sincerely
-**[healthcare provider]** COVID-19 medical team
-If you need to cancel this appointment please call **[service number]** quoting your medical request number **[request id]** asap to free up resources for other people who urgently need them.`
-
-`Dear **[patient’s name]**,
-We have received your request for medical help. Unfortunately you have provided invalid or unidentifiable contact information based on which our team is unable to make an appointment for you. If you wish to seek for help please start a new session. We thank you for using our service correctly to allow us to save most lives possible. 
-Yours sincerely
-**[healthcare provider]** COVID-19 medical team`
+![Sample templates](https://github.com/PatientAid2020/Development/blob/master/attachments/Notification%20templates.png)
 
 ## 3.7.Contextual info
 We want to make our services self-explanatory and comprehensive to the user, a few features help to achieve so. 
