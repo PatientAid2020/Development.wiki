@@ -85,7 +85,10 @@ Below epics are identified to form the scope of PaitentAid MVP:
 
 # 4.Design concerns
 ## 4.1.Patient data protection compliance
-### 4.1.1.Medical metadata driven 
-PatientAid needs to be designed in a way to be as much metadata driven as possible, for a number of reasons: 
-* Assessment/triage criteria may vary from individual healthcare providers, or change over time when the outbreak develops, therefore we need to rely on corresponding questions and answers, as well as the model to carry out the assessment process, 100% from each healthcare provider adopter. 
-* Although patient data protection has been relaxed for COVID-19 by several countries, we want to design PaitentAid to collect and keep as little patient data as possible. This needs to 
+PatientAid needs to be designed in a way to be as much configurable as possible, for a number of reasons: 
+* Assessment/triage criteria may vary from individual healthcare providers, or change over time when the outbreak develops, corresponding questions and answers, as well as the model to carry out the assessment process, will need to be customised by each healthcare provider adopter whenever needed.  
+* Although patient data protection has been relaxed for COVID-19 by several countries, we want to design PaitentAid to collect and keep as little patient data as possible. This needs to demonstrated and proved by both persistence and process of the patient data collected. 
+
+Therefore we have been considering below design options: 
+* `Metadata driven' approach: this will make almost all customisable content is designed as metadata, e.g. symptoms, underlying diseases, notification templates etc. See some sample data in the spreadsheet [Metadata sheet] (https://github.com/PatientAid2020/Development/blob/master/attachments/Patient%20metadata%20and%20matrix.xlsx).`
+* `Process and calculation of collected patient medical data is performed on the frontend without any communication to the backend or to persist. Only till the assessment is complete to work out the triage decision, the result along with patient's minimal contact info is passed on to the backend to persist.`
