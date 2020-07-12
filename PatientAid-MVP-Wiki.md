@@ -68,15 +68,15 @@ As PatientAid is designed upon broad range of metadata to be prepared or tailore
 
 ## 3.9.Scope 
 Below epics are identified to form the scope of PaitentAid MVP: 
-* Provide the landing page with T&Cs consent
-* The patient to consider acute symptoms and the first step 
-* The patient to consider COVID-19 related symptoms 
-* The patient to consider underlying diseases 
-* The patient to provide demographic info
-* The patient to provide minimal and necessary contact info 
-* The patient is presented with a triage result 
-* The patient is able to discard the session 
-* The coordinator is able to update the patient record with the confirmed appointment 
-* The coordinator is able to indicate an invalid patient record
-* The system sends a notification to the patient 
-* An admin user is able to upload medical metadata at anytime required 
+1. Provide the landing page with T&Cs consent
+1. The patient to consider acute symptoms and the first step 
+1. The patient to consider COVID-19 related symptoms 
+1. The patient to consider underlying diseases 
+1. The patient to provide demographic info
+1. The patient to provide minimal and necessary contact info 
+1. The patient is presented with a triage result 
+1. The patient is able to discard the session 
+1. The coordinator is able to update the patient record with the confirmed appointment 
+1. The coordinator is able to indicate an invalid patient record
+1. The system sends a notification to the patient 
+1. An admin user is able to upload medical metadata at anytime required 
