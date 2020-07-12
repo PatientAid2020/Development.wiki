@@ -33,7 +33,7 @@ In the last step the patient is then presented a few demographic questions which
 ## 3.3.The patient provides necessary contact information for help to deliver 
 As indicated by the wireframe the patient then is asked to provide contact information that is mandatory for the help to be delivered by the healthcare provider. 
 
-![Sample Wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.2.4%20basic%20contact%20info.png)
+![Sample Wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.3%20basic%20contact%20info.png)
 
 ## 3.4.The patient completes the session and is presented with a triage decision 
 Within few seconds based on data collected during the assessment steps the patient is informed with one of below triage decisions:  
@@ -42,7 +42,7 @@ Within few seconds based on data collected during the assessment steps the patie
 * To be diagnosed via a telemedicine session: The patient is advised to check email for further notification of the appointment once it's confirmed;
 * To be taken into the hospital ASAP: The patient is told to wait for further email about the ambulance appointment. 
 
-![Sample Wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.2.8%20result.png)
+![Sample Wireframe](https://github.com/PatientAid2020/Development/blob/master/attachments/3.4%20result.png)
 
 ## 3.5.The healthcare coordinator users make appointments for the patient
 The coordinator user works in dedicated groups/roles to make appointments on patient's behalf, this is done by going through different queues of patient assessment records. 
