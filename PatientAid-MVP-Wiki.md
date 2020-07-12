@@ -32,12 +32,12 @@ Within few seconds based on data collected during the assessment steps the patie
 
 ## 3.5.The healthcare coordinator users make appointments for the patient
 The coordinator user works in dedicated groups/roles to make appointments on patient's behalf, this is done by going through different queues of patient assessment records. 
-### The coordinator user makes and confirms an appointment for the valid patient record
+### 3.5.1The coordinator user makes and confirms an appointment for the valid patient record
 Provided valid contact information once the coordinator manages to make the appointment and confirms with corresponding service provider, the coordinator is able to update the patient record by filling the appointment details via a pre-canned template and confirms the update. 
-### The patient record is invalid
+### 3.5.2The patient record is invalid
 If the coordinator is unable to make the appointment due to erroneous key contact information, i.e. home address is invalid for ambulance, or invalid email address for test or telemedicine appointment, the coordinator indicates the appointment is unsuccessful and opts the reason. 
 
-## The patient receives the notification via an email and/or text message 
+## 3.6.The patient receives the notification via an email and/or text message 
 Based on pre-canned templates, the system delivers the notification to the patient via an email and/or text. This covers both successful and unsuccessful cases. Below are two sample templates with parameters in square bracket. 
 
 Dear **[patient’s name]**,
@@ -54,4 +54,29 @@ If you need to cancel this appointment please call **[service number]** quoting 
 Dear **[patient’s name]**,
 We have received your request for medical help. Unfortunately you have provided invalid or unidentifiable contact information based on which our team is unable to make an appointment for you. If you wish to seek for help please start a new session. We thank you for using our service correctly to allow us to save most lives possible. 
 Yours sincerely
-**[healthcare provider]** COVID-19 medical team  
+**[healthcare provider]** COVID-19 medical team
+
+## 3.7.Contextual info
+We want to make our services self-explanatory and comprehensive to the user, a few features help to achieve so. 
+### 3.7.1.Display Policy and acquire consents before the patient starts 
+The full policy document and terms and conditions drafted by our legal team will be displayed via a link clicked by the user, the user is required with consent before the session starts. 
+### 3.7.2.Display text explanatory text in webpages that collect patient's data 
+Similar to the NHS example, the patient should be given an explanation of why information in context has been asked from the patient. 
+
+## 3.8.Data import
+As PatientAid is designed upon broad range of metadata to be prepared or tailored by the healthcare provider, a facility for a user to be able to load those data into database at deployment stage and later as needed is required. 
+
+# 4.Scope 
+Below epics are identified to form the scope of PaitentAid MVP: 
+## 4.1. Provide the landing page with T&Cs consent
+## 4.2. The patient to consider acute symptoms and the first step 
+## 4.3. The patient to consider COVID-19 related symptoms 
+## 4.4. The patient to consider underlying diseases 
+## 4.5. The patient to provide demographic info
+## 4.6. The patient to provide minimal and necessary contact info 
+## 4.7. The patient is presented with a triage result 
+## 4.8. The patient is able to discard the session 
+## 4.9. The coordinator is able to update the patient record with the confirmed appointment 
+## 4.10. The coordinator is able to indicate an invalid patient record
+## 4.11. The system sends a notification to the patient 
+## 4.12. An admin user is able to upload medical metadata at anytime required 
